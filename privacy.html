@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Remember</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #ec4899;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f8fafc;
+        --muted: #cbd5e1;
+        --border: #334155;
+      }
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      color: var(--text);
+    }
+    h2 {
+      font-size: 1.2rem;
+      margin-top: 1.75rem;
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 1.25rem;
+    }
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+    code {
+      background: rgba(236, 72, 153, 0.12);
+      color: var(--text);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    a {
+      color: var(--accent);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Política de Privacidad — Remember</h1>
+    <p class="meta">Última actualización: 19 de diciembre de 2026</p>
+
+    <p>
+      En <strong>Remember</strong> valoramos tu privacidad. Esta aplicación está diseñada para
+      que puedas crear y organizar recuerdos fotográficos y audiovisuales de forma privada.
+      A continuación te explicamos qué datos utiliza la app y cómo los protege.
+    </p>
+
+    <h2>1. Almacenamiento local en tu dispositivo</h2>
+    <p>
+      Todas las fotografías, audios, nombres, títulos y dedicatorias que agregas en
+      <strong>Remember</strong> se almacenan <strong>únicamente de forma local</strong> dentro
+      de la carpeta privada de la aplicación en tu teléfono. Nosotros no contamos con servidores
+      propios ni recopilamos, vendemos o compartimos tu información personal con terceros.
+    </p>
+
+    <h2>2. Respaldos opcionales en Google Drive</h2>
+    <p>
+      Si decides utilizar la función de <strong>Respaldar</strong> o <strong>Restaurar</strong>,
+      la aplicación solicitará autorización mediante Google OAuth únicamente para el permiso
+      <code>https://www.googleapis.com/auth/drive.appdata</code>.
+    </p>
+    <ul>
+      <li>
+        Este permiso solo permite que <strong>Remember</strong> cree, actualice y descargue
+        su propio archivo de respaldo (<code>remember_backup.zip</code>) dentro de la carpeta
+        oculta de la aplicación en tu Google Drive (<code>appDataFolder</code>).
+      </li>
+      <li>
+        La aplicación <strong>no tiene acceso</strong> a tus demás archivos, carpetas, fotos ni
+        correos de Google Drive.
+      </li>
+      <li>
+        Puedes revocar este permiso o eliminar los datos ocultos en cualquier momento desde
+        <em>Google Drive → Configuración → Administrar aplicaciones</em> o desde los ajustes de
+        seguridad de tu cuenta de Google.
+      </li>
+    </ul>
+
+    <h2>3. Permisos de la aplicación</h2>
+    <ul>
+      <li><strong>Galería / Cámara:</strong> solo para que elijas o captures las fotos que deseas incluir en tus recuerdos.</li>
+      <li><strong>Exportación a Galería:</strong> cuando pulsas <em>Guardar fotos en Galería</em> o <em>Exportar a Video MP4</em>, los archivos se guardan en las carpetas públicas <code>Pictures/Remember</code> y <code>Movies/Remember</code> de tu dispositivo.</li>
+      <li><strong>Internet:</strong> se utiliza exclusivamente para comunicarte con Google Drive cuando inicias un respaldo o una restauración.</li>
+    </ul>
+
+    <h2>4. Uso de datos de Google</h2>
+    <p>
+      El uso y la transferencia de información recibida desde las APIs de Google por parte de
+      <strong>Remember</strong> cumplen con la
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+        Política de Datos de Usuario de los Servicios de API de Google
+      </a>,
+      incluidos los requisitos de uso limitado.
+    </p>
+
+    <h2>5. Contacto</h2>
+    <p>
+      Si tienes dudas sobre esta política de privacidad o sobre el funcionamiento de
+      <strong>Remember</strong>, puedes escribir al correo de contacto del desarrollador
+      configurado en la ficha de la aplicación.
+    </p>
+  </main>
+</body>
+</html>
